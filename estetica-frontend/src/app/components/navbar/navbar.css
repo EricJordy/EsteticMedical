@@ -1,0 +1,79 @@
+nav.navbar {
+  background-color: white;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+  padding: 15px 0;
+  z-index: 1000;
+}
+
+.logo-texto {
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--color-primario);
+  letter-spacing: 1px;
+  text-decoration: none;
+}
+
+.logo-accent {
+  color: var(--color-secundario);
+}
+
+.nav-link {
+  color: var(--color-primario) !important;
+  font-size: 14px;
+  font-weight: 500;
+  letter-spacing: 0.5px;
+  padding: 8px 15px !important;
+  text-transform: uppercase;
+  transition: color 0.3s;
+}
+
+.nav-link:hover,
+.nav-link.activo {
+  color: var(--color-secundario) !important;
+}
+
+.btn-cita {
+  background-color: var(--color-secundario);
+  color: white !important;
+  padding: 10px 22px;
+  border-radius: 3px;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  text-decoration: none;
+  transition: background-color 0.3s;
+}
+
+.btn-cita:hover {
+  background-color: var(--color-primario);
+}
+
+.navbar-toggler {
+  border: none;
+  background: none;
+  font-size: 24px;
+  cursor: pointer;
+}
+
+.hamburger-icon {
+  color: var(--color-primario);
+}
+
+@media (max-width: 991px) {
+  .navbar-collapse {
+    display: none;
+    width: 100%;
+    padding: 15px 0;
+  }
+  .navbar-collapse.show {
+    display: block;
+  }
+  .nav-item {
+    padding: 5px 0;
+  }
+  .btn-cita {
+    display: inline-block;
+    margin-top: 10px;
+  }
+}

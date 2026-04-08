@@ -1,0 +1,93 @@
+footer {
+  background-color: var(--color-primario);
+  color: #ccc;
+  padding: 60px 0 0 0;
+  margin-top: 80px;
+}
+
+.footer-logo {
+  color: white;
+  font-size: 22px;
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+
+.footer-logo span {
+  color: var(--color-secundario);
+}
+
+.footer-descripcion {
+  font-size: 14px;
+  line-height: 1.7;
+  color: #aaa;
+}
+
+.footer-titulo {
+  color: white;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  margin-bottom: 20px;
+}
+
+.footer-links {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-links li {
+  margin-bottom: 10px;
+}
+
+.footer-links a {
+  color: #aaa;
+  text-decoration: none;
+  font-size: 14px;
+  transition: color 0.3s;
+}
+
+.footer-links a:hover {
+  color: var(--color-secundario);
+}
+
+.footer-contacto {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-contacto li {
+  font-size: 14px;
+  margin-bottom: 10px;
+  color: #aaa;
+  line-height: 1.6;
+}
+
+.footer-bottom {
+  border-top: 1px solid rgba(255,255,255,0.1);
+  margin-top: 40px;
+  padding: 20px 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.footer-bottom p {
+  font-size: 13px;
+  color: #777;
+  margin: 0;
+}
+
+.redes a {
+  color: #aaa;
+  text-decoration: none;
+  font-size: 13px;
+  margin-left: 15px;
+  transition: color 0.3s;
+}
+
+.redes a:hover {
+  color: var(--color-secundario);
+}

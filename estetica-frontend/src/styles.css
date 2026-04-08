@@ -1,0 +1,42 @@
+/* Bootstrap */
+@import "bootstrap/dist/css/bootstrap.min.css";
+
+/* Variables de color de la estética - puedes cambiar estos colores después */
+:root {
+  --color-primario: #2c3e50;
+  --color-secundario: #c9a96e;
+  --color-fondo: #fafafa;
+  --color-texto: #333333;
+  --fuente-principal: 'Helvetica Neue', Arial, sans-serif;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--fuente-principal);
+  background-color: var(--color-fondo);
+  color: var(--color-texto);
+}
+
+/* Clase utilitaria para botones de la estética */
+.btn-estetica {
+  background-color: var(--color-secundario);
+  color: white;
+  border: none;
+  padding: 12px 30px;
+  border-radius: 3px;
+  font-size: 14px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn-estetica:hover {
+  background-color: var(--color-primario);
+  color: white;
+}
