@@ -1,1 +1,87 @@
-<p>nosotros works!</p>
+<!-- HERO -->
+<section class="nosotros-hero">
+  <div class="hero-overlay"></div>
+  <div class="container">
+    <span class="seccion-etiqueta">Conócenos</span>
+    <h1>Sobre Nosotros</h1>
+    <p>Profesionalismo, experiencia y pasión por la estética</p>
+  </div>
+</section>
+
+<!-- MISIÓN -->
+<section class="mision-seccion">
+  <div class="container">
+    <div class="row align-items-center">
+      <div class="col-lg-6 mb-4 mb-lg-0">
+        <span class="seccion-etiqueta">Nuestra misión</span>
+        <h2>Transformamos vidas, no solo cuerpos</h2>
+        <p>
+          En Esthétique Medicus creemos que la belleza exterior refleja el bienestar interior.
+          Nuestro objetivo es acompañarte en cada paso de tu transformación con seguridad,
+          ética y resultados naturales.
+        </p>
+        <p>
+          Cada procedimiento es personalizado según tu anatomía, tus deseos y tus
+          condiciones de salud, garantizando siempre tu seguridad ante todo.
+        </p>
+        <div class="stats-row">
+          <div class="stat">
+            <span class="stat-numero">+10</span>
+            <span class="stat-label">Años de experiencia</span>
+          </div>
+          <div class="stat">
+            <span class="stat-numero">+500</span>
+            <span class="stat-label">Pacientes satisfechos</span>
+          </div>
+          <div class="stat">
+            <span class="stat-numero">12+</span>
+            <span class="stat-label">Tratamientos disponibles</span>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-6">
+        <div class="doctor-perfil">
+          <div class="doctor-foto">👨‍⚕️</div>
+          <div class="doctor-datos">
+            <h3>Dr. Pedro Cardoso</h3>
+            <span class="especialidad">Cirujano Plástico y Estético</span>
+            <ul class="credenciales-lista">
+              <li>🎓 Especialización en Cirugía Plástica y Reparadora — UBA, Argentina</li>
+              <li>🏥 Doctor en Medicina y Cirugía — USFQ, Quito</li>
+              <li>🌎 Perfeccionamiento en USA, Colombia y España</li>
+              <li>✅ Miembro de sociedades científicas nacionales e internacionales</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- VALORES -->
+<section class="valores-seccion">
+  <div class="container">
+    <div class="text-center mb-5">
+      <span class="seccion-etiqueta">Por qué elegirnos</span>
+      <h2>Nuestros valores</h2>
+    </div>
+    <div class="row">
+      <div class="col-md-3 col-sm-6 mb-4" *ngFor="let valor of valores">
+        <div class="valor-card">
+          <span class="valor-icono">{{ valor.icono }}</span>
+          <h5>{{ valor.titulo }}</h5>
+          <p>{{ valor.descripcion }}</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="nosotros-cta">
+  <div class="container text-center">
+    <h2>¿Listo para tu transformación?</h2>
+    <p>Agenda una consulta y da el primer paso</p>
+    <a routerLink="/contacto" class="btn-estetica">Contáctanos hoy</a>
+  </div>
+</section>

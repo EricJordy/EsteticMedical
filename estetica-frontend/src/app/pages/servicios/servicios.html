@@ -1,1 +1,58 @@
-<p>servicios works!</p>
+<!-- HERO SERVICIOS -->
+<section class="servicios-hero">
+  <div class="hero-overlay"></div>
+  <div class="container">
+    <span class="seccion-etiqueta">Lo que ofrecemos</span>
+    <h1>Nuestros Servicios</h1>
+    <p>Tecnología de vanguardia y manos expertas para tu transformación</p>
+  </div>
+</section>
+
+<!-- CIRUGÍA PLÁSTICA -->
+<section class="categoria-seccion">
+  <div class="container">
+    <div class="categoria-header">
+      <span class="seccion-etiqueta">Procedimientos quirúrgicos</span>
+      <h2>Cirugía Plástica</h2>
+      <p>Realizamos cirugías en convenio con las mejores clínicas del país</p>
+    </div>
+    <div class="row">
+      <div class="col-lg-4 col-md-6 mb-4" *ngFor="let item of cirugiasPlasticas">
+        <div class="servicio-detalle-card">
+          <div class="card-icono">{{ item.icono }}</div>
+          <h4>{{ item.nombre }}</h4>
+          <p>{{ item.descripcion }}</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MEDICINA ESTÉTICA -->
+<section class="categoria-seccion alt">
+  <div class="container">
+    <div class="categoria-header">
+      <span class="seccion-etiqueta">Tratamientos no quirúrgicos</span>
+      <h2>Medicina Estética</h2>
+      <p>Resultados visibles sin necesidad de cirugía</p>
+    </div>
+    <div class="row">
+      <div class="col-lg-4 col-md-6 mb-4" *ngFor="let item of medicinaEstetica">
+        <div class="servicio-detalle-card">
+          <div class="card-icono">{{ item.icono }}</div>
+          <h4>{{ item.nombre }}</h4>
+          <p>{{ item.descripcion }}</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="servicios-cta">
+  <div class="container text-center">
+    <h2>¿No sabes qué tratamiento es el ideal para ti?</h2>
+    <p>Agenda una consulta y te asesoramos de manera personalizada</p>
+    <a routerLink="/contacto" class="btn-estetica">Agenda tu consulta gratuita</a>
+  </div>
+</section>

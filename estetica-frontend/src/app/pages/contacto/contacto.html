@@ -1,1 +1,130 @@
-<p>contacto works!</p>
+<!-- HERO -->
+<section class="contacto-hero">
+  <div class="hero-overlay"></div>
+  <div class="container">
+    <span class="seccion-etiqueta">Estamos para ti</span>
+    <h1>Contáctanos</h1>
+    <p>Agenda tu cita o resuelve tus dudas con nuestro equipo</p>
+  </div>
+</section>
+
+<!-- CONTENIDO PRINCIPAL -->
+<section class="contacto-seccion">
+  <div class="container">
+    <div class="row">
+
+      <!-- FORMULARIO -->
+      <div class="col-lg-7 mb-5 mb-lg-0">
+        <div class="formulario-card">
+          <h3>Agenda tu cita</h3>
+          <p class="formulario-subtitulo">Completa el formulario y te contactaremos a la brevedad</p>
+
+          <div class="form-group mb-3">
+            <label>Nombre completo *</label>
+            <input type="text" class="form-control"
+              [(ngModel)]="formulario.nombre"
+              placeholder="Tu nombre completo">
+          </div>
+
+          <div class="row">
+            <div class="col-md-6 mb-3">
+              <label>Correo electrónico *</label>
+              <input type="email" class="form-control"
+                [(ngModel)]="formulario.email"
+                placeholder="tu@email.com">
+            </div>
+            <div class="col-md-6 mb-3">
+              <label>Teléfono</label>
+              <input type="tel" class="form-control"
+                [(ngModel)]="formulario.telefono"
+                placeholder="+593 000 000 000">
+            </div>
+          </div>
+
+          <div class="mb-3">
+            <label>Servicio de interés</label>
+            <select class="form-control" [(ngModel)]="formulario.servicio">
+              <option value="">Selecciona un servicio...</option>
+              <option>Liposucción / Lipoescultura</option>
+              <option>Aumento de busto</option>
+              <option>Cirugía facial</option>
+              <option>Toxina botulínica</option>
+              <option>Ácido hialurónico</option>
+              <option>Plasma rico en plaquetas</option>
+              <option>Cavitación ultrasónica</option>
+              <option>Otro / Consulta general</option>
+            </select>
+          </div>
+
+          <div class="mb-4">
+            <label>Mensaje</label>
+            <textarea class="form-control" rows="4"
+              [(ngModel)]="formulario.mensaje"
+              placeholder="Cuéntanos en qué podemos ayudarte..."></textarea>
+          </div>
+
+          <button class="btn-estetica w-100" (click)="enviarFormulario()"
+            [disabled]="enviando">
+            {{ enviando ? 'Enviando...' : 'Enviar mensaje' }}
+          </button>
+
+          <div class="alerta-exito" *ngIf="enviado">
+            ✅ ¡Mensaje enviado! Te contactaremos pronto.
+          </div>
+        </div>
+      </div>
+
+      <!-- INFO DE CONTACTO -->
+      <div class="col-lg-5">
+        <div class="info-contacto">
+          <h3>Información de contacto</h3>
+
+          <div class="contacto-item">
+            <span class="contacto-icono">📍</span>
+            <div>
+              <strong>Dirección</strong>
+              <p>Quito, Edificio Liberty Plaza<br>Avenida 6 de Diciembre</p>
+            </div>
+          </div>
+
+          <div class="contacto-item">
+            <span class="contacto-icono">📞</span>
+            <div>
+              <strong>Teléfono / WhatsApp</strong>
+              <p>(+593) 098 165 8893</p>
+            </div>
+          </div>
+
+          <div class="contacto-item">
+            <span class="contacto-icono">✉️</span>
+            <div>
+              <strong>Correo electrónico</strong>
+              <p>aestheticec&#64;gmail.com</p>
+            </div>
+          </div>
+
+          <div class="contacto-item">
+            <span class="contacto-icono">🕐</span>
+            <div>
+              <strong>Horarios de atención</strong>
+              <p>Lunes a Viernes: 9h00 – 18h00<br>Sábado: 9h00 – 12h00</p>
+            </div>
+          </div>
+
+          <div class="redes-contacto">
+            <p>Síguenos en redes sociales</p>
+            <div class="redes-botones">
+              <a href="https://www.facebook.com/drpedrocardosoec" target="_blank" class="red-btn facebook">
+                Facebook
+              </a>
+              <a href="https://www.instagram.com/dr.pedrojosecardoso" target="_blank" class="red-btn instagram">
+                Instagram
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
